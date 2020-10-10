@@ -1,9 +1,13 @@
 
 
+![](https://github.com/villain749/WebVR/blob/master/buttons_only.jpg)
+
 
 **Description:**
 
 This is not another beat rhythm game. It’s not a game at all, but more of a guitar simulator. This is an app that lets you play chords on a virtual guitar. It functions similar to an autoharp so you can easily change chords and focus on rhythm and timing. It’s not explicitly an educational tool but it will prove useful for those learning to play guitar. So impress your dog, and annoy your friends as you become a guitar strumming master. 
+
+
 
 **Features:**
 
@@ -20,15 +24,19 @@ This is not another beat rhythm game. It’s not a game at all, but more of a gu
 *   Chords are displayed with indicators where your fingers would be. Great for keeping you on track or for those who are trying to learn to play for real. 
 *   Optimized for mobile and playable at very high framerates on moderate PC’s. 
 
+
 **Instruction:**
+
 
 **Moving objects:**
 
 The guitar, chords and Tabs can all be grabbed and moved by holding down the trigger. Only the tip of the drumstick can be used to interact with objects. 
 
+
 **Open menu:**
 
 Click in the thumbstick on either hand to open and close the menu. The menu consists of all the available chords, all the tabs, and the preset window. 
+
 
 **The Fing-Longer:**
 
@@ -69,17 +77,21 @@ When the menu is open use your long finger to highlight a chord or tab. Pull the
 
 Simply hover your drumstick over a chord to change to that chord. You do not need to click anything. Chords stay active until another chord is selected so you do not need to hold your hand over a chord the whole time you are playing it. 
 
+
 **Playing barre chords:**
 
 To play barre chords hold down one of the two face buttons for an “E” style or “A” style barre chords. You will notice some lines leading down to the fretboard that will help you position your hand appropriately. It does not matter how close your hand is to the fretboard or how it is oriented. Move your secondary hand over the fretboard to change chords. Moving over the top 3 strings will play an E-string rooted chord, the lower 3 strings will play an A-string rooted chord. You can easily mix barre chords with normal chords to play songs. 
+
 
 **Volume control:**
 
 The volume of the notes you play is dictated by two things: The distance to the strings, and the speed you are strumming. Lifting the pick up high above the strings will play them more quietly. Strumming slowly will play the string more quietly. It’s a little complicated but I tried to combine these two factors into something that felt good and allowed for a decent amount of expression while playing. You have an “EQ” looking thing on the guitar nut that gives you visual feedback for how loud that last notes were played. Additionally if you hold the primary hand grip.. Or squeeze it on the valve index it will add emphasis to the notes being played. This is useful if you  are trying to play single or arpeggiated notes where you can’t do it fast. 
 
+
 **Saving / Loading chord presets:**
 
 Use the load and save chord presets buttons in the main menu. There are 5 presets that will save and load the current active chords along with their positions. Saved presets will be writtent to the “Saved/GameSaves” folder.
+
 
 **Tablature:**
 
