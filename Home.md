@@ -38,7 +38,7 @@ The guitar, chords and Tabs can all be grabbed and moved by holding down the tri
 Click in the thumbstick on either hand to open and close the menu. The menu consists of all the available chords, all the tabs, and the preset window. 
 
 
-* **THE FING-LONGER:**
+* **THE FING-LONGER**
 
 While the menu is open your secondary hand will be represented by the fing-longer. It looks a little goofy but works by simply extending your selection range. 2D menu items can be interacted with even if they are out of range of the fing-longer. 
 
