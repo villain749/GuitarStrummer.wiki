@@ -88,16 +88,16 @@ To play barre chords hold down one of the two face buttons for an “E” style 
 The volume of the notes you play is dictated by two things: The distance to the strings, and the speed you are strumming. Lifting the pick up high above the strings will play them more quietly. Strumming slowly will play the string more quietly. It’s a little complicated but I tried to combine these two factors into something that felt good and allowed for a decent amount of expression while playing. You have an “EQ” looking thing on the guitar nut that gives you visual feedback for how loud that last notes were played. Additionally if you hold the primary hand grip.. Or squeeze it on the valve index it will add emphasis to the notes being played. This is useful if you  are trying to play single or arpeggiated notes where you can’t do it fast. 
 
 
-**SAVING / LOADING CHORDS PRESETS**
+* **SAVING / LOADING CHORDS PRESETS**
 
 Use the load and save chord presets buttons in the main menu. There are 5 presets that will save and load the current active chords along with their positions. Saved presets will be writtent to the “Saved/GameSaves” folder.
 
 
-**TABALATURE**
+* **TABALATURE**
 
 Tabs work almost exactly like chords. You open the menu and click on them to copy them into your scene. You will notice in the bottom right corner of a tab there is a “Load Chords” button. After the menu is closed you can click this button to load the chords that are associated with this tab. 
 
-**CUSTOM CHORDS / TABS**
+* **CUSTOM CHORDS / TABS**
 
 It is possible to save custom chords and custom tabs on Quest and PC. This is somewhat technical and not recommended for newbies. If you are still reading this then here is the rub. All custom content needs to be added at the root level of the “Saved” folder. On PC this will be a subfolder of wherever you unzipped the application, On Quest this will be in 
 
