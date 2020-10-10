@@ -25,7 +25,7 @@ This is not another beat rhythm game. It’s not a game at all, but more of a gu
 *   Optimized for mobile and playable at very high framerates on moderate PC’s. 
 
 
-**Instruction:**
+**Instructions:**
 
 
 **Moving objects:**
