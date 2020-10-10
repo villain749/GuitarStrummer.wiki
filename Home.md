@@ -1,9 +1,4 @@
-<!-- Copy and paste the converted output. -->
 
-<!-----
-NEW: Check the "Suppress top comment" option to remove this info from the output.
-
-Conversion time: 0.603 seconds.
 
 
 Using this Markdown file:
@@ -72,7 +67,7 @@ While the menu is open your secondary hand will be represented by the fing-longe
 
     Southpaws can check this box for a sinister play experience. 
 
-*   **Help: **
+*   **Help:**
 
     Displays a screen with instructions on how to play
 
@@ -151,7 +146,7 @@ It is possible to save custom chords and custom tabs on Quest and PC. This is so
     Custom tabs must be saved as “.jpg” format. They must be named with the prefix “tab_”. You should name them with a number, but you don’t have to. The code just searches for “tab_” .jpg. If you would like to associate chords with the custom tab then you need to add a matching text file. So for example if I find a file named “tab_42.jpg” I will search for a “tab_42.txt” chord file. The chord file needs to be formatted exactly as defined in the above section on custom chords. 
 
 
-    **Special note for Quest. **There is currently a bug with the quest. It does work but the first time the program attempts to load the tab texture it won’t work. The tab will show up but be completely black. If you restart the program it should load the tab as a proper texture. 
+    **Special note for Quest.** There is currently a bug with the quest. It does work but the first time the program attempts to load the tab texture it won’t work. The tab will show up but be completely black. If you restart the program it should load the tab as a proper texture. 
 
 **Known Issues:**
 
