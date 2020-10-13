@@ -1,4 +1,13 @@
 
+** Download Links **
+Quest APK:
+https://www.dropbox.com/s/8sifj7mebxx66kj/GuitarVR_UE4-Android-Shipping-armv7.apk?dl=1
+Quest OBB:
+https://www.dropbox.com/s/q9rstxjmx02zp6s/main.1.com.villain749.GuitarStrummer.obb?dl=1
+
+PCVR:
+https://www.dropbox.com/s/9mzq11svudsecv8/GuitarStrummer_v0.1.0.zip?dl=1
+
 
 ![](https://github.com/villain749/WebVR/blob/master/buttons_only.jpg)
 
@@ -151,6 +160,7 @@ It is possible to save custom chords and custom tabs on Quest and PC. This is so
 
 *   The Quest version has some playback issues. I am not sure why but even while the framerate is good playing back too many notes seems to jam it up. The end result is noticeable latency while playing. You may find it impossible to play as fast and fluidly on Quest as you can on PC. I have also experienced the sound dropping out sometimes. I am not 100% what is the cause of this bug but I am looking into it. 
 *   Click to add a new chord or tab can be impeaded if there is something blocking the way in the foreground. For now try to explicitly aim at the desired target only. 
+* The “Chorus” and “Distorted” sound banks don’t sound very good. I considered removing them, but thought maybe someone could find a use for it?
 
 **Release notes:**
 
