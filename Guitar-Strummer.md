@@ -1,12 +1,12 @@
 
 ** Download Links **
 Quest APK:
-https://www.dropbox.com/s/8sifj7mebxx66kj/GuitarVR_UE4-Android-Shipping-armv7.apk?dl=1
+[Quest_APK](https://www.dropbox.com/s/9mzq11svudsecv8/GuitarStrummer_v0.1.0.zip?dl=0)
 Quest OBB:
-https://www.dropbox.com/s/q9rstxjmx02zp6s/main.1.com.villain749.GuitarStrummer.obb?dl=1
+[Quest_OBB](https://www.dropbox.com/s/q9rstxjmx02zp6s/main.1.com.villain749.GuitarStrummer.obb?dl=1)
 
 PCVR:
-https://www.dropbox.com/s/9mzq11svudsecv8/GuitarStrummer_v0.1.0.zip?dl=1
+[PCVR_Zip](https://www.dropbox.com/s/9mzq11svudsecv8/GuitarStrummer_v0.1.0.zip?dl=1)
 
 
 ![](https://github.com/villain749/WebVR/blob/master/buttons_only.jpg)
