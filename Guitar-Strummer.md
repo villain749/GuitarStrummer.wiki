@@ -116,7 +116,7 @@ It is possible to save custom chords and custom tabs on Quest and PC. This is so
 “Internal Storage/UE4 Games/GuitarStrummer/Saved/”. I didn’t put a limit on the number of chords or tabs, but use in moderation as the UI can only support so much and the performance may suffer. 
 
 
-    1. **CUSTOM CHORDS**
+    **CUSTOM CHORDS**
 
 
     Custom Chords need to put into a file named “custom_chords.txt” they need to be formatted as follows:
@@ -149,7 +149,7 @@ It is possible to save custom chords and custom tabs on Quest and PC. This is so
         D, -1, -1, 50, 57, 62, 66
 
 
-    2. **CUSTOM TABS**
+    **CUSTOM TABS**
 
 
     Custom tabs must be saved as “.jpg” format. They must be named with the prefix “tab_”. You should name them with a number, but you don’t have to. The code just searches for “tab_” .jpg. If you would like to associate chords with the custom tab then you need to add a matching text file. So for example if I find a file named “tab_42.jpg” I will search for a “tab_42.txt” chord file. The chord file needs to be formatted exactly as defined in the above section on custom chords. 
