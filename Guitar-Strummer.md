@@ -116,6 +116,7 @@ It is possible to save custom chords and custom tabs on Quest and PC. This is so
 “Internal Storage/UE4 Games/GuitarStrummer/Saved/”. I didn’t put a limit on the number of chords or tabs, but use in moderation as the UI can only support so much and the performance may suffer. 
 
 **CUSTOM CHORDS**
+
 Custom Chords need to put into a file named “custom_chords.txt” they need to be formatted as follows:
 This is a comma separated values format that reads as such:
 Chord_name, first_str_#, second_str_#, third_str_#, fourth_str_#, fifth_str_#, sixth_str_#
@@ -123,19 +124,18 @@ Each line will create a new chord, The number for each string is the midi index 
 https://medium.com/@gmcerveny/midi-note-number-chart-for-ios-music-apps-b3c01df3cb19
 The lowest “E” is number 40. If you do not want to play a string then the index number should be -1. 
 Here is an example of a the contents of a “custom_chords.txt” file that adds 3 chords:
-        G, 43, 47, 50, 55, 62, 67
-        C, -1, 48, 52, 55, 60, 64
-        D, -1, -1, 50, 57, 62, 66
+>         G, 43, 47, 50, 55, 62, 67
+>         C, -1, 48, 52, 55, 60, 64
+>         D, -1, -1, 50, 57, 62, 66
 
 **CUSTOM TABS**
+
 Custom tabs must be saved as “.jpg” format. They must be named with the prefix “tab_”. You should name them with a number, but you don’t have to. The code just searches for “tab_” .jpg. If you would like to associate chords with the custom tab then you need to add a matching text file. So for example if I find a file named “tab_42.jpg” I will search for a “tab_42.txt” chord file. The chord file needs to be formatted exactly as defined in the above section on custom chords. 
 
 **Special note for Quest.** 
 There is currently a bug with the quest. It does work but the first time the program attempts to load the tab texture it won’t work. The tab will show up but be completely black. If you restart the program it should load the tab as a proper texture. 
 
 **KNOWN ISSUES**
-
-
 
 *   The Quest version has some playback issues. I am not sure why but even while the framerate is good playing back too many notes seems to jam it up. The end result is noticeable latency while playing. You may find it impossible to play as fast and fluidly on Quest as you can on PC. I have also experienced the sound dropping out sometimes. I am not 100% what is the cause of this bug but I am looking into it. 
 *   Click to add a new chord or tab can be impeaded if there is something blocking the way in the foreground. For now try to explicitly aim at the desired target only. 
