@@ -64,19 +64,19 @@ While the menu is open your secondary hand will be represented by the fing-longe
 
     There are 5 slots where you can save chord presets. All the chords  and their positions will be saved so you can jump right back in on your next session. 
 
-2.   **CLEAR ALL CHORDS / TABS**
+   **CLEAR ALL CHORDS / TABS**
 
     These buttons will clear out all the chords / tabs in your scene.
 
-3.   **LEFT HAND MODE**
+   **LEFT HAND MODE**
 
     Southpaws can check this box for a sinister play experience. 
 
-4.   **HELP**
+   **HELP**
 
     Displays a screen with instructions on how to play
 
-5.   **RESET VIEW**
+   **RESET VIEW**
 
     This will recenter you back at the guitar
 
@@ -108,6 +108,10 @@ Use the load and save chord presets buttons in the main menu. There are 5 preset
 * **TABALATURE**
 
 Tabs work almost exactly like chords. You open the menu and click on them to copy them into your scene. You will notice in the bottom right corner of a tab there is a “Load Chords” button. After the menu is closed you can click this button to load the chords that are associated with this tab. 
+
+* **Locomotion**
+It’s rather simple but you can move around with the thumbstick on your primary hand. Left / Right rotates your view.  Up / Down steps your forward and backward based on your head direction. 
+
 
 * **CUSTOM CHORDS / TABS**
 
