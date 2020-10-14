@@ -60,7 +60,7 @@ While the menu is open your secondary hand will be represented by the fing-longe
 
 
 
-1.    **PRESETS**
+    **PRESETS**
 
     There are 5 slots where you can save chord presets. All the chords  and their positions will be saved so you can jump right back in on your next session. 
 
