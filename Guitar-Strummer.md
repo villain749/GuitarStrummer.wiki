@@ -149,6 +149,6 @@ There is currently a bug with the quest. It does work but the first time the pro
 
 
 
-*   version 0.1.0
+*   version 0.1.1
 
     This is the first release everything is included and everything changed. Enjoy. 
