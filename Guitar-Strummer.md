@@ -109,7 +109,8 @@ Use the load and save chord presets buttons in the main menu. There are 5 preset
 
 Tabs work almost exactly like chords. You open the menu and click on them to copy them into your scene. You will notice in the bottom right corner of a tab there is a “Load Chords” button. After the menu is closed you can click this button to load the chords that are associated with this tab. 
 
-* **Locomotion**
+* **LOCOMOTION**
+
 It’s rather simple but you can move around with the thumbstick on your primary hand. Left / Right rotates your view.  Up / Down steps your forward and backward based on your head direction. 
 
 
