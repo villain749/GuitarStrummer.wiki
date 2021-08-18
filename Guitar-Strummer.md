@@ -1,7 +1,7 @@
 
 **Download Links**
 
-[Quest_APK](https://www.dropbox.com/s/b3upc3c92zvh84k/GuitarVR_UE4-Android-Shipping-armv7.apk?dl=1)
+[Quest_APK](https://www.dropbox.com/s/b5coob05fevzy3v/GuitarVR_UE4-Android-Shipping-arm64.apk?dl=1)
 
 [PCVR_Zip](https://www.dropbox.com/s/po7lyg4jk92f3ni/GuitarStrummerPC.zip?dl=1)
 
